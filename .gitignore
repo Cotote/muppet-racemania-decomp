@@ -10,6 +10,11 @@
 *.cue
 *.mcr
 
+# PC version: what the build makes (it may have a disc inside) and SDL2
+/port/out/
+/port/sdl/
+*.exe
+
 # written again by splat
 /slus_012.37.ld
 /slus_012.37.d

@@ -34,6 +34,9 @@ preservation, and has nothing to do with the game's makers or owners.
 - `python3 tools/match.py src/matched/func_X.c func_X -G8 --asG 0` — compare one function (address fields masked).
 - `python3 tools/verify.py src/matched/func_X.c func_X -G8 --asG 0` — strict check: every byte at the real address.
 
+## PC version
+`port/` turns the same C code into a Windows program. You need your own disc image to play: see [port/README.md](port/README.md).
+
 ## What we know
 - **$gp model:** only variables *defined in the same C file* use $gp. Every file builds with
   `-G8 --asG 0`, and each file defines the module variables it reaches via $gp. All matched files use this.

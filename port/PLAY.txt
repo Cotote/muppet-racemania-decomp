@@ -1,0 +1,24 @@
+MUPPET RACEMANIA FOR PC
+
+TO PLAY
+1. Put MuppetRaceMania.exe in its own folder.
+2. Open it. The first time, it asks for your disc image: pick the .chd, .cue or .bin file of your USA disc.
+   (Or put the disc image in the same folder and it finds it by itself.)
+Windows may say it doesn't know the program. Click "More info", then "Run anyway".
+
+KEYBOARD
+Arrows  steer / menus      Enter      Start       Backspace  Select
+X or Space   Cross         C   Circle        Z   Square        S   Triangle
+Q  L1    E  R1    1  L2    3  R2
+F11  full screen     F10  sharp / smooth picture     Tab (hold)  fast forward
+
+GAMEPAD
+Plug it in and play. Two gamepads for two players. With one gamepad, the keyboard also controls player 1.
+
+SAVES
+card1.mcr and card2.mcr, next to the program. They are normal PS1 memory card files, so emulators can use them too.
+
+IF IT CRASHES
+A box tells you where. Report that text on GitHub, with what you were doing. log.txt has more detail.
+
+The window, sound output and gamepads use SDL 2 (libsdl.org), which is free software.
