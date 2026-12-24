@@ -1,0 +1,60 @@
+# names for BITS/MEMORY.BIN (memory card screen); same layout as names.txt
+func_800E4338 AsciiToSjis clear # code
+func_800E4440 DrawKanji clear # code
+func_800E45A8 DrawCardTitle clear # code
+func_800E485C OpenCardEvents clear # code
+func_800E4AA0 CloseCardEvents clear # code
+func_800E4B94 EndCard clear # code
+func_800E4BB4 ClearHwEvents clear # code
+func_800E4C40 ClearSwEvents clear # code
+func_800E4CB4 GetCardState clear # code
+func_800E4E00 LoadCard clear # code
+func_800E4E8C WaitHwEvent clear # code
+func_800E4F30 WaitSwEvent clear # code
+func_800E4FD4 CheckCard clear # code
+func_800E5134 LoadFileIcon clear # code
+func_800E52F0 ReadCardDir clear # code
+func_800E5698 FormatCard clear # code
+func_800E576C SjisToText clear # code
+func_800E5B80 CreateSaveFile clear # code
+func_800E5BC8 WriteSaveFile clear # code
+func_800E5C64 SaveNewFile clear # code
+func_800E5D34 ReadSaveFile clear # code
+func_800E5E34 InitCardSystem clear # code
+func_800E5F80 LoadGame clear # code
+func_800E60BC SaveGame clear # code
+func_800E63C8 MemoryCardScreen clear # code
+func_800E85D0 AutoLoadGame clear # code
+func_800E876C DrawFade clear # code
+func_800E8968 LoadSlide clear # code
+func_800E8AFC UpdateSlideShow clear # code
+func_800E8BD4 ResetDrawMode clear # code
+func_800E8C78 _bu_init exact # Sony BIOS call
+func_800E8C88 _card_info exact # Sony BIOS call
+func_800E8C98 _card_load exact # Sony BIOS call
+func_800E8CA8 _new_card exact # Sony BIOS call
+func_800E8CB8 _card_clear exact # Sony LIBCARD
+func_800E8CF8 _card_write exact # Sony BIOS call
+func_800E8D08 InitCARD exact # Sony LIBCARD
+func_800E8D74 StartCARD exact # Sony LIBCARD
+func_800E8DAC StopCARD exact # Sony LIBCARD
+func_800991A0 open exact # Sony BIOS call
+func_800991B0 read exact # Sony BIOS call
+func_800991C0 write exact # Sony BIOS call
+func_800991D0 close exact # Sony BIOS call
+func_800991E0 format exact # Sony BIOS call
+func_800991F0 nextfile exact # Sony BIOS call
+func_80099200 erase exact # Sony BIOS call
+func_80099210 Krom2RawAdd exact # Sony BIOS call
+func_800993B0 firstfile exact # Sony LIBAPI
+D_800E9064 gSjisPunct clear # code
+D_800E9058 gSjisStart clear # code
+D_800E90D8 gCardState clear # code
+D_800E90DC gTitleBuf clear # code
+D_800E90E0 gCardChanged clear # code
+D_800E90E2 gAskToSave guess # set to 1 opens the screen in save mode
+D_800E90E8 gCardResult clear # 1 loaded, 2 load failed, 3 save failed, 4 saved
+D_800E90F0 gMenu clear # code
+func_800E56CC TextToSjis clear # code
+func_800E59A0 MakeCardHeader clear # code
+func_800E5F48 DeleteSaveFile clear # code

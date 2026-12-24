@@ -1,0 +1,1 @@
+# functions to leave for later (not worth it now), one per line with a reason

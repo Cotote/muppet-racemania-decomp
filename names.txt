@@ -1,0 +1,780 @@
+# address-symbol  name  how-sure  # source
+# exact = from Sony's library or the game's own text, clear = the code plainly does this, guess = best guess, please check
+func_80020150 FlipIfReadyBreak guess # code
+func_80020288 FlipIfReady clear # code
+func_800203BC GteDepthCueLight clear # code
+func_800203F0 RncUnpack clear # code
+func_80024594 MakeRacerMatrix clear # code
+func_80024AB4 MakeMatrixYXZ clear # code
+func_80024E40 MakeMatrixZXY clear # code
+func_800251AC MakeMatrixXY clear # code
+func_800252A4 MakeMatrixZY clear # code
+func_800253A4 MakeMatrixX clear # code
+func_80025408 MakeMatrixY clear # code
+func_8002546C MakeMatrixZ clear # code
+func_800254D0 ScaleMatrix clear # code
+func_80025604 MulMatrixRows clear # code
+func_800256BC HeapInit clear # code
+func_80025744 HeapCompact clear # code
+func_80025878 HeapAlloc clear # code
+func_800259DC HeapStats clear # code
+func_80025A5C HeapFreeSlots guess # code
+func_80025B8C CountModelPolys clear # code
+func_80025D30 CountModelFaces clear # code
+func_80025D8C UpdateRacerPoses clear # code
+func_800263BC IsRacerOnScreen clear # code
+func_8002669C UpdateRacerVisibility clear # code
+func_80026818 UpdateOneRacerVisibility clear # code
+func_80026920 InitMenuCrowd guess # code
+func_80026A50 DrawMenuCrowd guess # code
+func_80026F3C DrawRacerBody guess # code
+func_800276E8 DrawRacerModel guess # code
+func_80027DE0 DrawObjectsLit clear # code
+func_800289A0 DrawObjects clear # code
+func_80029390 UpdateVisibleItems clear # code
+func_8002976C DrawRacerReflection clear # code
+func_80029F40 RenderView clear # code
+func_8002AC7C RestoreFreeSlots guess # code
+func_8002ACD4 RestartDrawBuffer clear # code
+func_8002ADA8 DrawGroundDecals clear # code
+func_8002B71C SubdivideFace guess # code
+func_8002B7F8 DrawModelGT4Ofs clear # code
+func_8002BDAC DrawModelGT4 clear # code
+func_8002C328 DrawGroundModel clear # code
+func_8002CEBC SetupViewCamera clear # code
+func_8002D1E8 DrawScreenFade clear # code
+func_8002D72C ScaleObject clear # code
+func_8002D9E4 RotateObject clear # code
+func_8002DC14 PosePickups clear # code
+func_8002DF0C GetObjectPos clear # code
+func_8002DF88 MoveObjectTo clear # code
+func_8002E060 MoveObjectBy clear # code
+func_8002E13C CountObjectPolys clear # code
+func_8002E2F0 SetDrawDistance clear # code
+func_8002E3DC InitTrackData clear # code
+func_8002F52C AddDrawMode clear # code
+func_8002F5E4 DrawRect clear # code
+func_8002F6FC DrawRectBlend clear # code
+func_8002F8F4 DrawSprite clear # code
+func_8002FAF4 DrawSpriteScaled clear # code
+func_8002FD04 DrawSpriteRotated clear # code
+func_80030438 ResetSprites3D clear # code
+func_80030444 FlushSprites3D clear # code
+func_80030474 AddSprite3D clear # code
+func_800306A8 SetPolyCode clear # code
+func_800306D0 ClearRacerDecals guess # code
+func_800307D4 DrawTriangle clear # code
+func_80030AD8 AddAngledSprite3D clear # code
+func_80030D78 DrawMarkers guess # code
+func_800311AC UploadSpriteFrame clear # code
+func_800313BC DrawFaces3D clear # code
+func_80032120 DrawLine3D clear # code
+func_800325F8 DrawLine clear # code
+func_800326B4 SpawnStreak clear # code
+func_800327D0 UpdateStreaks clear # code
+func_80032928 DrawStreaks clear # code
+func_80032A40 DrawDirectionArrow clear # code
+func_800330D4 SpawnFlash clear # code
+func_80033440 UpdateSkidMarks clear # code
+func_80033B98 UpdateFlashes clear # code
+func_80033C44 DrawQuad3D clear # code
+func_800342B8 DrawFlashes clear # code
+func_80034AE4 ResetCameraMatrix clear # code
+func_80034BA4 FixupModels clear # code
+func_80034CE0 InitGateGrid guess # code
+func_80035004 AnimateGateGrid guess # code
+func_800351E4 DrawMeshObjects clear # code
+func_80036228 DrawMenuRacers clear # code
+func_800362D4 AddGlow3D clear # code
+func_800365C0 DrawRacerBox clear # code
+func_80036A34 DrawRacerSheet guess # code
+func_80037018 DrawRacerGlow guess # code
+func_80037364 DrawRacerFlame guess # code
+func_800376A4 DrawExhaustFlames clear # code
+func_80037B80 DrawRacerEffects clear # code
+func_800384B4 LinkFaceEdges guess # code
+func_800398F8 FlipQuad clear # code
+func_80039AFC ProjectModelVerts clear # code
+func_80039D90 DrawSceneryModel clear # code
+func_8003BE6C CountPacketPolys clear # code
+func_8003BEA4 CountListPolys clear # code
+func_8003BF00 SkipPacketList clear # code
+func_8003BF58 RegisterTextures clear # code
+func_8003C270 LoadModelFile clear # code
+func_8003C2D8 SetLevelPointers clear # code
+func_8003C44C DirFromAngles clear # code
+func_8003C4D4 FindFaceOwner clear # code
+func_8003C568 FindEdgeOwner clear # code
+func_8003C5FC UpdateWobble clear # code
+func_8003CCBC AimAt clear # code
+func_8003CD7C UpdateRacerTilt clear # code
+func_8003CF14 GetTriangleHeight clear # code
+func_8003D208 IsLeftOfLine guess # code
+func_8003D240 SlideAlongWall clear # code
+func_8003D760 LineHitsWall clear # code
+func_8003DA18 CheckWallHit clear # code
+func_8003DDB0 QueryGround clear # code
+func_8003E3A0 SetRacerDecal clear # code
+func_8003E59C MakeMatrixYZX clear # code
+func_8003E91C UpdateRacerGround clear # code
+func_8003FFB8 RotatePointX guess # code
+func_80040018 CollideRacers clear # code
+func_800418D8 CollideAllRacers clear # code
+func_80041A20 PickAiTargets clear # code
+func_80041CC4 SnapRacersToCameras guess # code
+func_80041E10 ReflectVector clear # code
+func_80042068 LoadTerFile clear # code
+func_800420CC LoadAxeFile clear # code
+func_80042130 SetupModelFile clear # code
+func_800421C4 ShowTrackPart guess # code
+func_8004229C HideTrackPart guess # code
+func_80042374 RaiseTrackPart clear # code
+func_80042494 SaveHeapTop clear # code
+func_800424E4 RestoreHeapTop clear # code
+func_80042534 BuildDepthTables clear # code
+func_80042720 VSyncHandler clear # code
+func_8004275C InitDisplay clear # code
+func_80042CC4 InitFrameBuffers clear # code
+func_80043024 ClearVram clear # code
+func_800430F8 InitGraphics clear # code
+func_8004321C InitSystem clear # code
+func_800432B4 ShutdownSystem clear # code
+func_80043304 FlipDisplay clear # code
+func_800434C8 SetRacerRumble clear # code
+func_8004357C SetPadMotor clear # code
+func_80043608 InitPads clear # code
+func_80043824 ReadPad clear # code
+func_80043F90 ReadPads clear # code
+func_80044008 ShrinkImage clear # code
+func_800441D8 LoadResourcePack clear # code
+func_80045C48 UploadFadedPalette clear # code
+func_80045F1C UploadSoftPalette clear # code
+func_8004627C LoadTrack clear # code
+func_800466BC RunMemoryCardScreen guess # code
+func_80046794 UpdateSkyColor guess # code
+func_80046DFC DrawSkyImage clear # code
+func_80047218 SetSkyScroll clear # code
+func_8004729C ProfileMark clear # code
+func_80047334 ProfileReset clear # code
+func_80047368 SplitAccent clear # code
+func_800474E8 DrawText clear # code
+func_80047F1C DrawProgressBar clear # code
+func_80048A0C DrawMiniMap clear # code
+func_80049440 DrawPickupBanner guess # code
+func_80049A10 ToMinSec clear # code
+func_80049AC0 DrawFinalLapText clear # code
+func_80049C70 DrawPrompt guess # code
+func_80049EC0 DrawPlaceNumber clear # code
+func_80049FD8 DrawDamageGauge clear # code
+func_8004A310 DrawSpeedometer clear # code
+func_8004A6F0 DrawMenuItem clear # code
+func_8004A878 DrawRecordsScreen clear # code
+func_8004BDB8 DrawSpinIcon1 clear # code
+func_8004BE80 DrawSpinIcon2 clear # code
+func_8004BF5C DrawRockIcon clear # code
+func_8004C048 DrawAnimatedIcon clear # code
+func_8004C184 DrawItemIcons clear # code
+func_8004CBC8 DrawSplitHud clear # code
+func_8004CDD4 DrawLapLabel clear # code
+func_8004CEA0 DrawLapHud clear # code
+func_8004DAE0 DrawRaceHud clear # code
+func_8004E198 DrawChickenCount guess # code
+func_8004E2A8 DrawTimeHud clear # code
+func_8004E814 DrawPrizeText guess # code
+func_8004E8E8 DrawWeaponSelect clear # code
+func_8004EEDC DrawBattleScores clear # code
+func_8004F1C8 DrawItemCounters clear # code
+func_8004F688 DrawRacerHud clear # code
+func_80050440 DrawOptionsText clear # code
+func_80050B2C DrawRaceClock clear # code
+func_80050DB8 DrawPressStart clear # code
+func_80050ED0 GetEventName clear # code
+func_80050F64 DrawModeTitle clear # code
+func_800514AC DrawRating clear # code
+func_80051698 DrawFrontEnd clear # code
+func_8005C2EC UpdateRaceClock clear # code
+func_8005CBE4 ResetViewState clear # code
+func_8005CC94 InitSpriteTable clear # code
+func_8005CE60 PlayMovie clear # code
+func_8005CFA4 StartPads clear # code
+func_8005D024 StopPads clear # code
+func_8005D080 DrawSkyTiles clear # code
+func_8005D908 UpdateCameraZone clear # code
+func_8005DB94 ResetCameraZones clear # code
+func_8005DC14 UpdateVisibilityMap clear # code
+func_8005DEFC WaitAndFlip clear # code
+func_8005DF74 ShowNextPicture clear # code
+func_8005E260 InitScreenOffset guess # code
+func_8005E290 RunOverlay5E290 guess # code
+func_8005E2D4 SetScreenOffset clear # code
+func_8005E38C ScrollTexture clear # code
+func_8005E538 DrawFogBand clear # code
+func_8005E7D4 AddDrawEnvTop clear # code
+func_8005E85C AddDrawEnvBottom clear # code
+func_8005E8E4 AddDrawEnvHud clear # code
+func_8005E96C SetViewRect clear # code
+func_8005E9D4 StopAllVoices clear # code
+func_8005EA94 LoadSoundBank clear # code
+func_8005EC88 KeyOnScaled clear # code
+func_8005ED54 MoveSoundsOffVoice clear # code
+func_8005EECC PlaySound clear # code
+func_8005EFD8 UpdateSounds clear # code
+func_8005F168 PlayLoopSound clear # code
+func_8005F6B0 InitSound clear # code
+func_8005F71C SetVolumes clear # code
+func_8005F75C StrToUpper clear # code
+func_8005F7BC MakeCdPath clear # code
+func_8005F7C0 MakeCdPathTail clear # code
+func_8005F810 WaitCdFile clear # code
+func_8005F84C GetFileSize clear # code
+func_8005F944 RestartCdAudio clear # code
+func_8005F9AC PauseMusic clear # code
+func_8005FA18 StopMusic clear # code
+func_8005FAA4 ResumeMusic clear # code
+func_8005FB48 UpdateMusicQueue clear # code
+func_8005FC30 OnCdEvent clear # code
+func_8005FC40 InitCd clear # code
+func_8005FD00 FindMusicFiles clear # code
+func_8005FDF4 LoadFile clear # code
+func_8005FF14 ReadFile clear # code
+func_80060034 ReadFileRetry clear # code
+func_80060090 StartXaStream clear # code
+func_800600EC SetXaMode clear # code
+func_80060134 XaEndCallback clear # code
+func_80060160 XaReadyCallback clear # code
+func_800602C4 PlayXaTrack clear # code
+func_80060468 PlayMusicOnce guess # code
+func_80060490 PlayMusicLooped guess # code
+func_800604BC IsMusicPlaying clear # code
+func_800604C8 FindLastMusicSlot clear # code
+func_80060524 QueueTrackMusic clear # code
+func_80060580 QueueVoiceJingle clear # code
+func_800606D0 QueueRaceJingle clear # code
+func_80060878 SetTweenTarget clear # code
+func_80060944 GetModelPartPos clear # code
+func_800609F4 InitRacer clear # code
+func_800616A0 InitAmbientSounds clear # code
+func_800617CC UpdateAmbientSounds clear # code
+func_80061BC4 SnapRacerToPad clear # code
+func_80061F08 CountWarps clear # code
+func_80061FC0 UpdateWarp clear # code
+func_800627E0 HoldRacerAtPoint clear # code
+func_800628FC UpdateLaunchPad clear # code
+func_80062E38 FindTrackEdge clear # code
+func_800632BC UpdateSpinningRings clear # code
+func_80063554 InitLifts clear # code
+func_800637B8 InitPlatforms clear # code
+func_80063A98 UpdateBlinkLights clear # code
+func_80063C24 UpdateJumpRamps clear # code
+func_80064384 EaseRacerTilt guess # code
+func_80064428 EaseTo2 clear # code
+func_800644EC EaseTo3 clear # code
+func_800645F4 PlayWheelSound clear # code
+func_80064738 StepSprings clear # code
+func_80064B5C UpdateRacer clear # code
+func_80068C6C FireProjectile clear # code
+func_80069334 HitBase clear # code
+func_80069648 UpdateProjectiles clear # code
+func_8006B1C8 PlaceMenuRacers clear # code
+func_8006B828 UseItem clear # code
+func_8006C388 UpdateRacerStates clear # code
+func_8006E564 PlaceChicken clear # code
+func_8006EA2C CatchChickenEffect clear # code
+func_8006EC4C UpdateChicken clear # code
+func_8006F1FC CheckTrackEdges clear # code
+func_8006F2D0 PointInQuad clear # code
+func_8006F410 FindTrackSegment clear # code
+func_8006F64C UpdateRacerSegment clear # code
+func_8006FB2C GetTrackEdgePoints clear # code
+func_80070084 GetTrackProgress clear # code
+func_800702C4 GetRailCamera clear # code
+func_80070418 UpdateCamera clear # code
+func_800728C0 PickRacerTarget clear # code
+func_80072C28 UseOwnVehicle clear # code
+func_80072D8C InitPlayerSelect clear # code
+func_80072EBC GetMenuSize clear # code
+func_80073138 VehicleSelectInput clear # code
+func_80073B0C MenuColumnInput guess # code
+func_80073C58 ConfirmCharacter clear # code
+func_80073D5C ConfirmVehicle clear # code
+func_80073E44 CheckPlayersReady clear # code
+func_800744EC OptionsInput clear # code
+func_80074850 VolumeInput clear # code
+func_80074A94 MenuInput clear # code
+func_80078538 PickTournamentScreen guess # code
+func_800786B4 MainLoop clear # code
+func_80078D48 DrawFogBands clear # code
+func_80078F38 DrawFrame clear # code
+func_8007916C UpdateRace clear # code
+func_8007A3A0 UpdateMenu clear # code
+func_8007A620 PlaySoundAt clear # code
+func_8007A7F4 PlayVoiceLines clear # code
+func_8007A9DC AnimateTextures clear # code
+func_8007B26C GetSteerSteps clear # code
+func_8007B3A0 IsFarFromCameras clear # code
+func_8007B448 InitPickups clear # code
+func_8007B800 InitPadDecals guess # code
+func_8007BBF0 UpdatePickups clear # code
+func_8007D174 StartFade clear # code
+func_8007D1C0 UpdateFade clear # code
+func_8007D304 UpdateRumble clear # code
+func_8007D58C RotateOffset clear # code
+func_8007D660 AddRacerShadows clear # code
+func_8007E21C AddWorldSprites clear # code
+func_8007F03C SpawnRacerParticles clear # code
+func_80081170 FindNearestNode clear # code
+func_80081BF4 SamplePath clear # code
+func_80081DC4 ReturnZero clear # code
+func_80081DD8 CheckCheckpoint clear # code
+func_800823D4 AdjustLevel guess # code
+func_80082450 SimulateBattle clear # code
+func_80082708 UpdateRaceProgress clear # code
+func_800834C0 SortRacePositions clear # code
+func_800837F8 UpdateRacePositions clear # code
+func_80083B08 LoadSceneModels clear # code
+func_80084490 InitLevelObjects clear # code
+func_800859EC UpdateLevelObjects clear # code
+func_800861F0 AddShadowQuad clear # code
+func_8008650C UpdateWeather clear # code
+func_80086B7C UpdateAiAim clear # code
+func_80086DF0 UpdateRacerParts clear # code
+func_800870B4 ClearParticles clear # code
+func_800870E8 SpawnParticle clear # code
+func_8008727C UpdateParticles clear # code
+func_80087ACC CalcCharacterHeights clear # code
+func_80087B6C CalcVehiclePartHeights clear # code
+func_80087D10 CalcStatRanges clear # code
+func_80087EB4 InitVehicleTable clear # code
+func_80089B98 PickRandomMusic clear # code
+func_80089CA8 PickRandomCourse clear # code
+func_80089DB8 AddLoadingSprite clear # code
+func_80089F80 DrawLoadingBar clear # code
+func_8008A57C StepLoadingBar clear # code
+func_8008A620 FadeInLoadingScreen clear # code
+func_8008A6FC ShowPicture clear # code
+func_8008A834 WaitForStart clear # code
+func_8008A9AC SetBossCharacters clear # code
+func_8008AAC8 FindCourseInGrid clear # code
+func_8008AB5C SetEventFromCourse clear # code
+func_8008ACE4 StartRace clear # code
+func_8008B1BC RandomVehicle clear # code
+func_8008B258 RandomFreeCharacter clear # code
+func_8008B36C BuildRivalList clear # code
+func_8008B488 SetRacerVehicle guess # code
+func_8008B644 SetRacerCharacter guess # code
+func_8008B9AC PickTournamentCourses clear # code
+func_8008BAF8 InitRaceGrid clear # code
+func_8008BE68 CheckUnlocks clear # code
+func_8008C4AC InitSession clear # code
+func_8008EF48 ResetTournaments guess # code
+func_8008EFAC ResetCourseGrid clear # code
+func_8008F128 UnlockAllCourses clear # code
+func_8008F1F0 ResetVehicleUnlocks clear # code
+func_8008F2AC ResetUnlocks clear # code
+func_8008F374 UnlockAllVehicles guess # code
+func_8008F448 ResetSaveData clear # code
+func_8008F788 ResetCheatInput clear # code
+func_8008F7E8 MatchCheatCode clear # code
+func_8008F884 ApplyCheat clear # code
+func_8008FBEC InitViewRects clear # code
+func_8008FEA8 InitWeather clear # code
+func_8009004C FindRacerPath clear # code
+func_80090424 WalkPathForward clear # code
+func_80090670 WalkPathBack clear # code
+func_80090914 AiSteer clear # code
+func_80090C9C RandomAiButtons clear # code
+func_80090D00 AiFollowPath clear # code
+func_80090FAC AiDrive clear # code
+func_80091264 GetDemoPad clear # code
+func_800912F8 GetAiPad clear # code
+func_800913F4 UpdateFlyCamera clear # code
+func_8009192C InitAiModes clear # code
+func_80091AA8 InitBarrels clear # code
+func_80091B8C UpdateBarrels clear # code
+func_80092458 RelocateSoundBank clear # code
+func_800925A8 LoadModelSet clear # code
+func_800927E4 FindSelectSlot clear # code
+func_80092878 FindCharacterSlot clear # code
+func_80092928 LoadVehicle clear # code
+func_80092B08 LoadCharacter clear # code
+func_80092CCC LoadSelectAssets clear # code
+func_80092F20 LoadBossAssets clear # code
+func_8009320C __main exact # Sony PsyQ 4.4 2MBYTE
+func_800932D0 strcat exact # Sony PsyQ 4.4 LIBC
+func_800932E0 strcmp exact # Sony PsyQ 4.4 LIBC
+func_80093300 strcpy_ exact # Sony PsyQ 4.4 LIBC strcpy (the underscore stops GCC from using its built-in)
+func_80093330 memcpy exact # Sony PsyQ 4.4 LIBC
+func_80093340 memset exact # Sony PsyQ 4.4 LIBC
+func_80093350 rand exact # Sony PsyQ 4.4 LIBC
+func_80093380 sprintf exact # Sony PsyQ 4.4 LIBC
+func_80093C90 memcmp exact # Sony PsyQ 4.4 LIBC
+func_80093CE8 InitGeom exact # Sony PsyQ 4.4 LIBGTE
+func_80093D70 SquareRoot0 exact # Sony PsyQ 4.4 LIBGTE
+func_80093EA0 VectorNormal exact # Sony PsyQ 4.4 LIBGTE
+func_800940B0 MulMatrix0 exact # Sony PsyQ 4.4 LIBGTE
+func_800941C0 TransMatrix exact # Sony PsyQ 4.4 LIBGTE
+func_800941F0 SetRotMatrix exact # Sony PsyQ 4.4 LIBGTE
+func_80094220 SetTransMatrix exact # Sony PsyQ 4.4 LIBGTE
+func_80094240 SetGeomOffset exact # Sony PsyQ 4.4 LIBGTE
+func_80094260 SetGeomScreen exact # Sony PsyQ 4.4 LIBGTE
+func_8009440C OuterProduct0 exact # Sony PsyQ 4.4 LIBGTE
+func_80094480 RotTransPers exact # Sony PsyQ 4.4 LIBGTE
+func_800944B0 NormalClip exact # Sony PsyQ 4.4 LIBGTE
+func_800944E0 RotTransPers4 exact # Sony PsyQ 4.4 LIBGTE
+func_80094560 RotAverage3 exact # Sony PsyQ 4.4 LIBGTE
+func_800945C0 RotAverage4 exact # Sony PsyQ 4.4 LIBGTE
+func_80094640 RotAverageNclip3 exact # Sony PsyQ 4.4 LIBGTE
+func_800946D0 RotAverageNclip4 exact # Sony PsyQ 4.4 LIBGTE
+func_80094780 DivideGT4 exact # Sony PsyQ 4.4 LIBGTE
+func_80095010 ratan2 exact # Sony PsyQ 4.4 LIBGTE
+func_80095270 ResetGraph exact # Sony PsyQ 4.4 LIBGPU
+func_80095554 SetDispMask exact # Sony PsyQ 4.4 LIBGPU
+func_800955EC DrawSync exact # Sony PsyQ 4.4 LIBGPU
+func_80095770 ClearImage exact # Sony PsyQ 4.4 LIBGPU
+func_80095898 LoadImage exact # Sony PsyQ 4.4 LIBGPU
+func_80095958 MoveImage exact # Sony PsyQ 4.4 LIBGPU
+func_80095AD8 ClearOTagR exact # Sony PsyQ 4.4 LIBGPU
+func_80095BE0 DrawOTag exact # Sony PsyQ 4.4 LIBGPU
+func_80095C50 PutDrawEnv exact # Sony PsyQ 4.4 LIBGPU
+func_80095E1C PutDispEnv exact # Sony PsyQ 4.4 LIBGPU
+func_80096438 SetDrawEnv exact # Sony PsyQ 4.4 LIBGPU
+func_800981A0 SetDefDrawEnv exact # Sony PsyQ 4.4 LIBGPU
+func_80098260 SetDefDispEnv exact # Sony PsyQ 4.4 LIBGPU
+func_800982A0 GetTPage exact # Sony PsyQ 4.4 LIBGPU
+func_800982E0 SetTile exact # Sony PsyQ 4.4 LIBGPU
+func_80098300 SetLineG2 exact # Sony PsyQ 4.4 LIBGPU
+func_80098320 SetDrawMode exact # Sony PsyQ 4.4 LIBGPU
+func_800983C0 VSync exact # Sony PsyQ 4.4 LIBETC
+func_800985F0 ResetCallback exact # Sony PsyQ 4.4 LIBETC
+func_80098680 VSyncCallback exact # Sony PsyQ 4.4 LIBETC
+func_800986E4 StopCallback exact # Sony PsyQ 4.4 LIBETC
+func_80099100 OpenEvent exact # Sony PsyQ 4.4 LIBAPI
+func_80099140 EnableEvent exact # Sony PsyQ 4.4 LIBAPI
+func_80099180 EnterCriticalSection exact # Sony PsyQ 4.4 LIBAPI
+func_80099190 ExitCriticalSection exact # Sony PsyQ 4.4 LIBAPI
+func_800992DC GetRCnt exact # Sony PsyQ 4.4 LIBAPI
+func_80099AD0 SsSeqCalledTbyT exact # Sony PsyQ 4.4 LIBSND
+func_8009A9C0 SsInit exact # Sony PsyQ 4.4 LIBSND
+func_8009AA00 SsSetMVol exact # Sony PsyQ 4.4 LIBSND
+func_8009AC80 SsUtReverbOn exact # Sony PsyQ 4.4 LIBSND
+func_8009AF40 SsSetSerialVol exact # Sony PsyQ 4.4 LIBSND
+func_8009B050 SsSetTickMode exact # Sony PsyQ 4.4 LIBSND
+func_8009B1A0 SsSetTickCallback exact # Sony PsyQ 4.4 LIBSND
+func_8009B3F0 SsUtKeyOn exact # Sony PsyQ 4.4 LIBSND
+func_8009B890 SsUtKeyOnV exact # Sony PsyQ 4.4 LIBSND
+func_8009BBEC SsUtKeyOffV exact # Sony PsyQ 4.4 LIBSND
+func_8009BC9C SsUtSetDetVVol exact # Sony PsyQ 4.4 LIBSND
+func_8009DF50 SsVabClose exact # Sony PsyQ 4.4 LIBSND
+func_8009E000 SsVabOpenHead exact # Sony PsyQ 4.4 LIBSND
+func_8009E500 SsVabTransBody exact # Sony PsyQ 4.4 LIBSND
+func_8009E5C0 SsVabTransCompleted exact # Sony PsyQ 4.4 LIBSND
+func_800A07B4 SpuGetAllKeysStatus exact # Sony PsyQ 4.4 LIBSPU
+func_800A0840 SpuSetVoicePitch exact # Sony PsyQ 4.4 LIBSPU
+func_800A13B0 CdInit exact # Sony PsyQ 4.4 LIBCD
+func_800A15C8 CdSetDebug exact # Sony PsyQ 4.4 LIBCD
+func_800A1698 CdReadyCallback exact # Sony PsyQ 4.4 LIBCD
+func_800A16AC CdControl exact # Sony PsyQ 4.4 LIBCD
+func_800A17E8 CdControlF exact # Sony PsyQ 4.4 LIBCD
+func_800A191C CdControlB exact # Sony PsyQ 4.4 LIBCD
+func_800A1A68 CdMix exact # Sony PsyQ 4.4 LIBCD
+func_800A1A88 CdGetSector exact # Sony PsyQ 4.4 LIBCD
+func_800A1B0C CdIntToPos exact # Sony PsyQ 4.4 LIBCD
+func_800A1C10 CdPosToInt exact # Sony PsyQ 4.4 LIBCD
+func_800A33F0 CdSearchFile exact # Sony PsyQ 4.4 LIBCD
+func_800A4460 CdRead exact # Sony PsyQ 4.4 LIBCD
+func_800A45FC CdReadSync exact # Sony PsyQ 4.4 LIBCD
+func_800A5720 PadStartCom exact # Sony PsyQ 4.4 LIBPAD
+func_800A5740 PadStopCom exact # Sony PsyQ 4.4 LIBPAD
+func_800A57AC PadGetState exact # Sony PsyQ 4.4 LIBPAD
+func_800A5878 PadInfoMode exact # Sony PsyQ 4.4 LIBPAD
+func_800A5AEC PadSetActAlign exact # Sony PsyQ 4.4 LIBPAD
+func_800A5B24 PadSetMainMode exact # Sony PsyQ 4.4 LIBPAD
+func_800A5B6C PadSetAct exact # Sony PsyQ 4.4 LIBPAD
+func_800A7BC0 PadInitDirect exact # Sony PsyQ 4.4 LIBPAD
+D_800A88C0 gSinTable clear # code
+D_800AC118 gMusicLevels clear # code
+D_800AC138 gSoundLevels clear # code
+D_800AC1E4 gCourseGrid clear # code
+D_800AC208 gCharacterGrid clear # code
+D_800AC21C gCharacterInfo clear # code
+D_800AC220 gCharacterIcons clear # code
+D_800AC5E4 gVehicleInfo clear # code
+D_800ACB30 gCourseInfo clear # code
+D_800AD08C gCheatCodes clear # code
+D_800AFEC8 gFadeR clear # code
+D_800AFECA gFadeB clear # code
+D_800AFECC gFadeG clear # code
+D_800AFED0 gFadeLevel clear # code
+D_800AFED2 gFadeTarget clear # code
+D_800AFF20 gCosTable clear # code
+D_800B0200 txtLap exact # text "LAP"
+D_800B020C txtLaps exact # text "LAPS"
+D_800B0210 txtNoLapsCompleted exact # text "NO LAPS COMPLETED"
+D_800B0214 txtTotalTime exact # text "TOTAL TIME"
+D_800B0218 txtDidNotFinish exact # text "DID NOT FINISH"
+D_800B021C txtDamage exact # text "DAMAGE"
+D_800B0224 txtHit exact # text "HIT"
+D_800B0228 txtHits exact # text "HITS"
+D_800B0230 txtOut exact # text "OUT"
+D_800B0234 txtYouBeat exact # text "YOU BEAT"
+D_800B0238 txtBeatYou exact # text "BEAT YOU"
+D_800B023C txtNewCourse exact # text "NEW COURSE"
+D_800B0248 txtWinner exact # text "WINNER"
+D_800B0254 txtLoser exact # text "LOSER"
+D_800B0258 txtOutOfTime exact # text "OUT OF TIME"
+D_800B0264 txtTime exact # text "TIME"
+D_800B0268 txtTokensCollected exact # text "TOKENS COLLECTED"
+D_800B026C txtStarsCollected exact # text "STARS COLLECTED"
+D_800B0270 txtFoodCollected exact # text "FOOD COLLECTED"
+D_800B0274 txtDoozerRescued exact # text "DOOZER RESCUED"
+D_800B0280 txtDemo exact # text "DEMO"
+D_800B0284 txtPressStart exact # text "PRESS START"
+D_800B0288 txtController exact # text "CONTROLLER"
+D_800B0294 txtJump exact # text "JUMP"
+D_800B02A0 txtBrake exact # text "BRAKE"
+D_800B02A4 txtConfiguration exact # text "CONFIGURATION"
+D_800B02A8 txtVibration exact # text "VIBRATION"
+D_800B02C4 txtPaused exact # text "PAUSED"
+D_800B02C8 txtMusicVolume exact # text "MUSIC VOLUME"
+D_800B02CC txtSoundVolume exact # text "SOUND VOLUME"
+D_800B02D0 txtContinue exact # text "CONTINUE"
+D_800B02DC txtRetire exact # text "RETIRE"
+D_800B02E8 txtRestart exact # text "RESTART"
+D_800B02EC txtAdjustSound exact # text "ADJUST SOUND"
+D_800B02F0 txtQuitTournament exact # text "QUIT TOURNAMENT"
+D_800B02F8 txtYes exact # text "YES"
+D_800B0300 txtNo exact # text "NO"
+D_800B0304 txtTournamentChampion exact # text "TOURNAMENT CHAMPION"
+D_800B0310 txtPoints exact # text "POINTS"
+D_800B031C txtBeat exact # text "BEAT"
+D_800B0320 txtBeatSweetums exact # text "BEAT SWEETUMS"
+D_800B0324 txtBeatBeauregaard exact # text "BEAT BEAUREGAARD"
+D_800B0328 txtBeatBillGillAndJill exact # text "BEAT BILL, GILL AND JILL"
+D_800B032C txtBeatMarleyAndMarley exact # text "BEAT MARLEY AND MARLEY"
+D_800B0330 txtBeatTheChief exact # text "BEAT THE CHIEF"
+D_800B0334 txtBeatVanNeuter exact # text "BEAT VAN NEUTER"
+D_800B0340 txtReady exact # text "READY"
+D_800B034C txtBattleTheMuppets exact # text "BATTLE THE MUPPETS"
+D_800B0350 txtBestTime exact # text "BEST TIME"
+D_800B0354 txtBestLap exact # text "BEST LAP"
+D_800B0358 txt1PlayerRace exact # text "1 PLAYER RACE"
+D_800B035C txt2PlayerRace exact # text "2 PLAYER RACE"
+D_800B0360 txt1PlayerBattle exact # text "1 PLAYER BATTLE"
+D_800B0364 txt2PlayerBattle exact # text "2 PLAYER BATTLE"
+D_800B0368 txt1PlayerBattleRace exact # text "1 PLAYER BATTLE RACE"
+D_800B036C txt2PlayerBattleRace exact # text "2 PLAYER BATTLE RACE"
+D_800B0370 txt1PlayerStuntTrial exact # text "1 PLAYER STUNT TRIAL"
+D_800B0374 txt2PlayerStuntRace exact # text "2 PLAYER STUNT RACE"
+D_800B0380 txtSecrets exact # text "SECRETS"
+D_800B0384 txtGameMenu exact # text "GAME MENU"
+D_800B0394 txtReverseRace exact # text "REVERSE RACE"
+D_800B0398 txtPlayMovie exact # text "PLAY MOVIE"
+D_800B039C txtDogfight exact # text "DOGFIGHT"
+D_800B03A0 txtBossChallenge exact # text "BOSS CHALLENGE"
+D_800B03A4 txtDoozerBattle exact # text "DOOZER BATTLE"
+D_800B03A8 txtBattleAsBoss exact # text "BATTLE AS BOSS"
+D_800B03AC txtChickenChase exact # text "CHICKEN CHASE"
+D_800B03B8 txtReverse exact # text "REVERSE"
+D_800B03BC txtTournament exact # text "TOURNAMENT"
+D_800B03C0 txtAdventure exact # text "ADVENTURE"
+D_800B03C4 txtStartTieBreaker exact # text "START TIE-BREAKER"
+D_800B03C8 txtStartRace exact # text "START RACE"
+D_800B03CC txtStartBattle exact # text "START BATTLE"
+D_800B03D0 txtRacePoints exact # text "RACE POINTS"
+D_800B03D4 txtBattlePoints exact # text "BATTLE POINTS"
+D_800B03D8 txtTournamentPoints exact # text "TOURNAMENT POINTS"
+D_800B03DC txtFinalTable exact # text "FINAL TABLE"
+D_800B03E8 txtTheEnd exact # text "THE END"
+D_800B03EC txtMeetTheMuppets exact # text "MEET THE MUPPETS"
+D_800B03F0 txtSelectCourse exact # text "SELECT COURSE"
+D_800B03F4 txtChangeCourse exact # text "CHANGE COURSE"
+D_800B03F8 txtGameStatus exact # text "GAME STATUS"
+D_800B0404 txtOptions exact # text "OPTIONS"
+D_800B0408 txtSetControllers exact # text "SET CONTROLLERS"
+D_800B040C txtAdjustScreen exact # text "ADJUST SCREEN"
+D_800B0410 txtMemoryCard exact # text "MEMORY CARD"
+D_800B0414 txt1Player exact # text "1 PLAYER"
+D_800B0418 txt2Players exact # text "2 PLAYERS"
+D_800B0424 txtRace exact # text "RACE"
+D_800B0430 txtRaces exact # text "RACES"
+D_800B043C txtBattle exact # text "BATTLE"
+D_800B0448 txtBattles exact # text "BATTLES"
+D_800B044C txtBattleRace exact # text "BATTLE RACE"
+D_800B0450 txtRace1Lap exact # text "RACE 1 LAP"
+D_800B0454 txtRaceNLaps exact # text "RACE %i LAPS"
+D_800B0460 txtAfter exact # text "AFTER"
+D_800B0464 txtCatchNChickens exact # text "CATCH %i CHICKENS"
+D_800B0468 txtCanYouGetNPoints exact # text "CAN YOU GET %i POINTS?"
+D_800B046C txtInsertController exact # text "INSERT CONTROLLER"
+D_800B0470 txtInController exact # text "IN CONTROLLER"
+D_800B047C txtPort exact # text "PORT"
+D_800B0548 txtTestDrive exact # text "TEST DRIVE"
+D_800B0554 txtMusic exact # text "MUSIC"
+D_800B0560 txtStunt exact # text "STUNT"
+D_800B056C txtRaceA exact # text "RACE A"
+D_800B0578 txtRaceB exact # text "RACE B"
+D_800B057C txtCopyTheButtons exact # text "COPY THE BUTTONS"
+D_800B0580 txtCourseFinished exact # text "COURSE FINISHED"
+D_800B0584 txtMovieCollected exact # text "MOVIE COLLECTED"
+D_800B0588 txtFinishTheCourse exact # text "FINISH THE COURSE"
+D_800B058C txtReverseBattleRace exact # text "REVERSE BATTLE RACE"
+D_800B0590 txtMuppetsAndVehicles exact # text "MUPPETS AND VEHICLES"
+D_800B0594 txtStudio exact # text "STUDIO"
+D_800B0598 txtArches exact # text "ARCHES"
+D_800B059C txtFraggleRock exact # text "FRAGGLE ROCK"
+D_800B05A0 txtEndCourses exact # text "END COURSES"
+D_800B05AC txtReset exact # text "RESET"
+D_800B05B0 txt1NewVehicle exact # text "1 NEW VEHICLE"
+D_800B05B4 txtSpecialMove exact # text "SPECIAL MOVE"
+D_800B05B8 txtKnockouts exact # text "KNOCKOUTS"
+D_800B05BC txtBestCrash exact # text "BEST CRASH"
+D_800B05C0 txtBackToMainMenu exact # text "BACK TO MAIN MENU"
+D_800B05C4 txtBackToCredits exact # text "BACK TO CREDITS"
+D_800B05CC txtP1 exact # text "P1"
+D_800B05D4 txtP2 exact # text "P2"
+D_800B05D8 txtGameStatusChangedSaveGame exact # text "GAME STATUS CHANGED - SAVE GAME"
+D_800B05DC txtNewGame exact # text "NEW GAME"
+D_800B05E0 txtPlayer1 exact # text "PLAYER 1"
+D_800B05E4 txtPlayer2 exact # text "PLAYER 2"
+D_800B05E8 txtNotCollected exact # text "NOT COLLECTED"
+D_800B05F4 txtNotWon exact # text "NOT WON"
+D_800B05F8 txtAlreadyPicked exact # text "ALREADY PICKED"
+D_800B074D gMusicTrack clear # code
+D_800B0760 gMusicFlags clear # code
+D_800B07E2 gModeFlags clear # code
+D_800B0A50 gMusicVolume clear # code
+D_800B0A60 gFadeSpeed clear # code
+D_800B0A8C gNumSprites3D clear # code
+D_800B0A90 gFlipReady clear # code
+D_800B0A94 gRaceTime clear # code
+D_800B0AB0 gAimYaw clear # code
+D_800B0AB4 gAimPitch clear # code
+D_800B0AC4 gPathNodes clear # code
+D_800B0AE0 gCeilingFace clear # code
+D_800B0AEC gTicks clear # code
+D_800B0B04 gCeilingY clear # code
+D_800B0B0C gGroundFace clear # code
+D_800B0B24 gGroundY clear # code
+D_800B0B3C gLevelFile clear # code
+D_800B0B9A gEvent clear # code
+D_800B0BA8 gViewIndex clear # code
+D_800B0BCC gRandomBytes clear # code
+D_800B0C14 gWorkBuffer clear # code
+D_800B0C28 gObjects clear # code
+D_800B0C50 gPathSegments clear # code
+D_800B0C70 gCountdown guess # code
+D_800B0C98 gNumExtraRacers guess # code
+D_800B0CA6 gSplitScreen clear # code
+D_800B0CD4 gDrawDistance clear # code
+D_800B0D46 gMode clear # code
+D_800B0D68 gPrimEnd clear # code
+D_800B0D80 gDrawFlags guess # code
+D_800B0D90 gFrameCount clear # code
+D_800B0D9C gDrawBuf clear # code
+D_800B0DA6 gNumLaps clear # code
+D_800B0DB8 gLoadingBar clear # code
+D_800B0DD8 gVSyncCount clear # code
+D_800B0DFE gNumRacers clear # code
+D_800B0E24 gMenuCursor clear # code
+D_800B0E28 gNumCameras clear # code
+D_800B0E40 gNumProfileMarks clear # code
+D_800B0E60 gCamera clear # code
+D_800B0E70 gSoundVolume clear # code
+D_800B0E9E gViewX0 clear # code
+D_800B0EA0 gViewY0 clear # code
+D_800B0EA4 gViewX1 clear # code
+D_800B0EA6 gViewY1 clear # code
+D_800B0EEC gPrimPtr clear # code
+D_800B0F88 gFadeDone clear # code
+D_800B0FAC gCourse clear # code
+D_800B4540 gStreaks clear # code
+D_800BC668 gModelParts clear # code
+D_800C30A8 gRacers clear # code
+D_800C4F40 gCameras clear # code
+D_800C54A8 gCheatInput clear # code
+D_800C84B8 gFlashes clear # code
+D_800C8B38 gDecals clear # code
+D_800CB658 gChicken clear # code
+D_800D1C40 gLevelSections clear # code
+D_800D3F90 gCdPath clear # code
+D_800D75D0 gWeatherDrops clear # code
+D_800D8AC0 gSoundSlots clear # code
+D_800D8F90 gRankKeys clear # code
+D_800D8F94 gRankOrder clear # code
+D_800D8FD0 gVehicleTable clear # code
+D_800DD598 gModelGroups clear # code
+D_800DDC50 gProjectiles clear # code
+D_800DF688 gSprites3D clear # code
+D_800DFD88 gRotated clear # code
+D_800DFD98 gTextBuf clear # code
+D_800DFF00 gTextures clear # code
+D_800E0190 gBestTimes clear # code
+D_800E0196 gCourseFlags clear # code
+D_800E02C0 gVehicleUnlocks clear # code
+D_800E0390 gMusicSetting clear # code
+D_800E0C20 gParticles clear # code
+D_800E1B70 gPickups clear # code
+D_800E3DE0 gHeapArea clear # code
+D_800B0480 txtPleaseWait exact # text "PLEASE WAIT"
+D_800B048C txtSquareLoad exact # text "s LOAD"
+D_800B0498 txtCrossSave exact # text "x SAVE"
+D_800B04A4 txtTriangleExit exact # text "t EXIT"
+D_800B04A8 txt1BlockUsed exact # text "1 BLOCK USED"
+D_800B04AC txtBlocksUsed exact # text "BLOCKS USED"
+D_800B04B8 txtEmpty exact # text "EMPTY"
+D_800B04BC txtNotAMuppetRacemaniaSaveGame exact # text "NOT A MUPPET RACEMANIA SAVE GAME"
+D_800B04C0 txtPressCrossToLoad exact # text "PRESS x TO LOAD"
+D_800B04C4 txtPressCrossToSave exact # text "PRESS x TO SAVE"
+D_800B04C8 txtPressCrossToOverwrite exact # text "PRESS x TO OVERWRITE"
+D_800B04CC txtRequires1Block exact # text "REQUIRES 1 BLOCK"
+D_800B04D0 txtMemoryCardIsFull exact # text "MEMORY CARD IS FULL"
+D_800B04D4 txtConfirmLoad exact # text "CONFIRM LOAD"
+D_800B04D8 txtConfirmSave exact # text "CONFIRM SAVE"
+D_800B04DC txtConfirmOverwrite exact # text "CONFIRM OVERWRITE"
+D_800B04E0 txtPressCrossToConfirm exact # text "PRESS x TO CONFIRM"
+D_800B04E4 txtPressTriangleToExit exact # text "PRESS t TO EXIT"
+D_800B04E8 txtGameLoaded exact # text "GAME LOADED"
+D_800B04EC txtFailedToLoad exact # text "FAILED TO LOAD"
+D_800B04F0 txtFailedToSave exact # text "FAILED TO SAVE"
+D_800B04F4 txtGameSaved exact # text "GAME SAVED"
+D_800B0500 txtLoading exact # text "LOADING"
+D_800B050C txtSaving exact # text "SAVING"
+D_800B0510 txtMemoryCardIsUnformatted exact # text "MEMORY CARD IS UNFORMATTED"
+D_800B0514 txtSquareFormat exact # text "s FORMAT"
+D_800B0518 txtFormatMemoryCard exact # text "FORMAT MEMORY CARD?"
+D_800B051C txtAreYouSure exact # text "ARE YOU SURE?"
+D_800B0520 txtNowFormatting exact # text "NOW FORMATTING"
+D_800B0524 txtFormattingComplete exact # text "FORMATTING COMPLETE"
+D_800B0528 txtCheckingMemoryCard exact # text "CHECKING MEMORY CARD"
+D_800B052C txtFailedToFormat exact # text "FAILED TO FORMAT"
+D_800B0530 txtPleaseInsertMemoryCard exact # text "PLEASE INSERT MEMORY CARD"
+D_800B0534 txtInMemoryCardSlot1 exact # text "IN MEMORY CARD SLOT 1"
+D_800B0538 txtNoGamesAvailable exact # text "NO GAMES AVAILABLE"
+D_800B053C txtMemoryCardSlot1 exact # text "MEMORY CARD SLOT 1"
+D_800B0540 txtNoMemoryCardDetected exact # text "NO MEMORY CARD DETECTED"
+D_800B0544 txtDoNotRemoveMemoryCard exact # text "DO NOT REMOVE MEMORY CARD"
+D_800B0DA8 gPadHeld clear # code
+D_800B0BAC gPadPrev clear # code
+D_800B0DBC gCard clear # code
+D_800B068C gTextR clear # code
+D_800B068D gTextG clear # code
+D_800B068E gTextB clear # code
+D_800B07DC gStatusChanged clear # code
+D_800B07DE gSaveDataSize clear # code
+D_800D8420 gSavedTimes clear # code
+D_800D3ED0 gSlides clear # code
+func_80093310 strlen exact # Sony BIOS call
+func_80093320 toupper exact # Sony BIOS call
+func_80093360 free exact # Sony BIOS call
+func_80093370 printf exact # Sony BIOS call
+func_80099110 CloseEvent exact # Sony BIOS call
+func_80099120 WaitEvent exact # Sony BIOS call
+func_80099130 TestEvent exact # Sony BIOS call
+func_800A1130 StSetRing clear # used as in Sony's sample movie player
+func_800A1184 CdSync clear # code
+func_800A4730 CdRead2 clear # used as in Sony's sample movie player
+func_800A49B0 StSetStream clear # used as in Sony's sample movie player
+func_800A4A40 StFreeRing clear # used as in Sony's sample movie player
+func_800A4B30 StGetNext clear # used as in Sony's sample movie player
+func_800A4C10 StCdInterrupt clear # used as in Sony's sample movie player
+D_800C4F38 StCdIntrFlag clear # used as in Sony's sample movie player

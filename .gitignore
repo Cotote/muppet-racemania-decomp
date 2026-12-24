@@ -1,0 +1,26 @@
+# game files and everything made from them: never commit these
+/SLUS_012.37
+/overlays/*.bin
+/assets/
+/asm/
+/build/
+/scratch/
+*.bin
+*.chd
+*.cue
+*.mcr
+
+# written again by splat
+/slus_012.37.ld
+/slus_012.37.d
+/overlays/*.ld
+/overlays/*.d
+/ovl_*
+
+# tools fetched separately
+/tools/gcc/
+/tools/maspsx/
+/tools/m2c/
+/tools/asm-differ/
+/tools/decomp-permuter/
+__pycache__/

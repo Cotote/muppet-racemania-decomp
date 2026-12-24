@@ -1,0 +1,73 @@
+# names for FMV/FMV.BIN (movie player); same layout as names.txt. "text" = the name appears in the file's own error messages
+func_800E4618 PlayMovie clear # code
+func_800E47A8 StrCallback clear # as in Sony's sample movie player
+func_800E4BF0 StrNext clear # as in Sony's sample movie player
+func_800E4D98 StrNextVlc clear # as in Sony's sample movie player
+func_800E4E18 StrSync clear # as in Sony's sample movie player
+func_800E4EB0 RunMovie clear # code
+func_800E56A4 DError guess # code
+func_800E56CC DInvalid guess # code
+func_800E5718 DInvalid2 guess # an unused copy of DInvalid
+func_800E5764 DLog2 guess # code
+func_800E578C DInit guess # code
+func_800E581C DJoin exact # text
+func_800E590C DSplit exact # text
+func_800E59F8 DLink exact # text
+func_800E5AC0 DUnlink exact # text
+func_800E5BC4 DCoalesce exact # text
+func_800E5DAC DAlloc exact # text
+func_800E5FEC DFree exact # text
+func_800E6100 PoolCreate guess # code
+func_800E618C PoolAlloc guess # code
+func_800E623C PoolDestroy guess # code
+func_800E62B0 PoolReset guess # code
+func_800E6318 iso_status guess # code
+func_800E6328 iso_filesize exact # text
+func_800E6388 iso_fileloc exact # text
+func_800E63E8 iso_int_to_pos guess # code
+func_800E6500 iso_init exact # text
+func_800E6708 iso_exit guess # code
+func_800E6740 iso_next_folder guess # code
+func_800E6778 iso_same_folder guess # code
+func_800E6804 iso_same_file guess # code
+func_800E68B0 iso_scan_folder guess # code
+func_800E69D8 find_file exact # text
+func_800E6BF0 iso_get_file_info exact # text
+func_800E6E04 iso_open exact # text
+func_800E6F00 iso_close clear # code
+func_800E6F48 iso_read exact # text
+func_800E7080 DecDCTReset clear # as in Sony's sample movie player
+func_800E71E4 DecDCTin clear # as in Sony's sample movie player
+func_800E7260 DecDCTout clear # as in Sony's sample movie player
+func_800E731C DecDCToutCallback clear # as in Sony's sample movie player
+func_800E7740 DecDCTvlc clear # as in Sony's sample movie player
+D_800E7AF0 gMovieNames clear # code
+D_800E7B6C gMovieLengths clear # code
+D_800E7BAC gFrame clear # code
+D_800E7BB0 gLastFrame clear # code
+D_800E7BB4 gNoPicture clear # code
+D_800E7BB8 gPictureWidth clear # code
+D_800E7BBC gPictureHeight clear # code
+D_800E7BC8 gCacheSector clear # code
+D_800E7BCC gCacheFolder clear # code
+D_800E7BD0 gFolderSize clear # code
+D_800E7BD4 gCacheSize guess # code
+D_800E7BD8 gOpenFiles clear # code
+D_800E7BDC gTrackStart clear # code
+D_800F8D60 gMovieLoc clear # code
+D_800F8D64 gFirstSlice clear # as in Sony's sample movie player
+D_800F8D70 gDec clear # code
+D_800F8DA0 gMovieEnded clear # code
+D_800F8DA8 gMovieSize clear # code
+D_800F8DB0 gBrightness clear # code
+D_800F8DB8 gFiles clear # code
+D_800F8EB8 gCdStatus clear # code
+D_800F9048 gCdEvent clear # code
+D_800F904C gIsoHeap clear # code
+D_800F9050 gPathTableSize clear # code
+D_800F9078 gPathTable clear # code
+D_800F9080 gMovieHeap clear # code
+D_8015E080 gSectorCache clear # code
+D_80160080 gHeap clear # code
+D_80160084 gPPW clear # as in Sony's sample movie player
+D_80160086 gFrameCount clear # code

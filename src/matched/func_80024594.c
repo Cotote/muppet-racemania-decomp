@@ -1,0 +1,81 @@
+#include "common.h"
+/* MakeRacerMatrix - racer model matrix: scale (f442, squash/stretch from f464), then rotate Y, Z, X; writes the
+ * transpose. Statement order and temp sharing found by tools/mtxsearch.py. */
+extern short gSinTable[];
+extern short *gCosTable;
+typedef struct { u16 vx, vy, vz, pad; } Ang;
+typedef struct { int vx, vy, vz, pad; } Vec;
+typedef struct { u8 pad[0x442]; short f442; u8 pad444[0x464 - 0x444]; u16 f464; } Car;
+void MakeRacerMatrix(Ang *r, MATRIX *out, Car *p) {
+    MATRIX m;
+    Vec sc;
+    short l;
+    int sx, cx, sy, cy, sz, cz;
+    int t0, t1, t2, t5, t6, t7, t9, t10, t11;
+
+    sx = gSinTable[r->vx & 0xFFF] / 4;
+    cx = gCosTable[r->vx & 0xFFF] / 4;
+    sy = gSinTable[r->vy & 0xFFF] / 4;
+    cy = gCosTable[r->vy & 0xFFF] / 4;
+    sz = gSinTable[r->vz & 0xFFF] / 4;
+    cz = gCosTable[r->vz & 0xFFF] / 4;
+    l = p->f464 + 0x1000;
+    if (l < 0x400)
+        l = 0x400;
+    sc.vx = (p->f442 << 12) / 4096;
+    sc.vy = l * p->f442 / 4096;
+    sc.vz = (p->f442 << 12) / 4096;
+    m.m[0][0] = sc.vx;
+    m.m[0][1] = 0;
+    m.m[0][2] = 0;
+    m.m[1][0] = 0;
+    m.m[1][1] = sc.vy;
+    m.m[1][2] = 0;
+    m.m[2][0] = 0;
+    m.m[2][1] = 0;
+    m.m[2][2] = sc.vz;
+    t9 = m.m[2][0] * cy + m.m[2][2] * sy;
+    t2 = m.m[0][0] * cy + m.m[0][2] * sy;
+    t5 = -(m.m[2][0] * sy) + m.m[2][2] * cy;
+    t7 = -(m.m[0][0] * sy) + m.m[0][2] * cy;
+    t0 = -(m.m[1][0] * sy) + m.m[1][2] * cy;
+    m.m[0][0] = t2 / 4096;
+    m.m[0][2] = t7 / 4096;
+    m.m[1][0] = (m.m[1][0] * cy + m.m[1][2] * sy) / 4096;
+    m.m[1][2] = t0 / 4096;
+    m.m[2][0] = t9 / 4096;
+    m.m[2][2] = t5 / 4096;
+    t10 = m.m[0][0] * cz - m.m[0][1] * sz;
+    t2 = m.m[1][0] * sz + m.m[1][1] * cz;
+    t6 = m.m[0][0] * sz + m.m[0][1] * cz;
+    t0 = m.m[1][0] * cz - m.m[1][1] * sz;
+    t9 = m.m[2][0] * cz - m.m[2][1] * sz;
+    t1 = m.m[2][0] * sz + m.m[2][1] * cz;
+    m.m[0][0] = t10 / 4096;
+    m.m[0][1] = t6 / 4096;
+    m.m[1][0] = t0 / 4096;
+    m.m[1][1] = t2 / 4096;
+    m.m[2][0] = t9 / 4096;
+    m.m[2][1] = t1 / 4096;
+    t2 = m.m[1][1] * cx - m.m[1][2] * sx;
+    t6 = m.m[0][1] * cx - m.m[0][2] * sx;
+    t7 = m.m[0][1] * sx + m.m[0][2] * cx;
+    t11 = m.m[1][1] * sx + m.m[1][2] * cx;
+    t1 = m.m[2][1] * cx - m.m[2][2] * sx;
+    t5 = m.m[2][1] * sx + m.m[2][2] * cx;
+    m.m[0][1] = t6 / 4096;
+    m.m[0][2] = t7 / 4096;
+    m.m[1][1] = t2 / 4096;
+    m.m[1][2] = t11 / 4096;
+    m.m[2][1] = t1 / 4096;
+    m.m[2][2] = t5 / 4096;
+    out->m[0][0] = m.m[0][0];
+    out->m[0][1] = m.m[1][0];
+    out->m[0][2] = m.m[2][0];
+    out->m[1][0] = m.m[0][1];
+    out->m[1][1] = m.m[1][1];
+    out->m[1][2] = m.m[2][1];
+    out->m[2][0] = m.m[0][2];
+    out->m[2][1] = m.m[1][2];
+    out->m[2][2] = m.m[2][2];
+}
