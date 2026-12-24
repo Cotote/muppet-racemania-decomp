@@ -13,8 +13,6 @@ PATCHES = [
     # a deliberate stop for the PS1 debugger
     ('src/matched/func_8005EA94.c', '__asm__ volatile(".word 0x0001000D");', ''),
     ('src/ovl_fmv/func_800E47A8.c', 'extern int StCdIntrFlag;', '#define StCdIntrFlag pc_no_flag\nstatic int pc_no_flag;'),
-    # known to the rest of the game by another name
-    ('src/matched/func_80060034.c', 'void XaEndCallback(int intr) {', 'void func_80060160(int intr) {'),
     # returned the result by accident as well
     ('src/matched/func_8003C270.c', 'void LoadModelFile(', 'int LoadModelFile('),
     ('src/matched/func_8003C270.c', 'extern void RegisterTextures(', 'extern int RegisterTextures('),

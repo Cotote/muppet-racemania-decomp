@@ -37,6 +37,13 @@ preservation, and has nothing to do with the game's makers or owners.
 ## PC version
 `port/` turns the same C code into a Windows program. You need your own disc image to play: see [port/README.md](port/README.md).
 
+## Other Muppet RaceMania projects
+- [vyxaloe/muppet-racemania-decomp](https://github.com/vyxaloe/muppet-racemania-decomp) came first (6 December 2026): a matching
+  decompilation of the main program. This one also covers the game's other two program files, the memory card screen and the
+  movie player, so all of the game's C code is here. It also has a PC version built from that code.
+- [TekRantGaming/muppet-racemania-recompiled](https://github.com/TekRantGaming/muppet-racemania-recompiled): a PC port by static recompilation.
+- [Ray-m-w/RustMania-Racing](https://github.com/Ray-m-w/RustMania-Racing): a rewrite from scratch in Rust.
+
 ## What we know
 - **$gp model:** only variables *defined in the same C file* use $gp. Every file builds with
   `-G8 --asG 0`, and each file defines the module variables it reaches via $gp. All matched files use this.
@@ -51,24 +58,26 @@ preservation, and has nothing to do with the game's makers or owners.
   0x80093214 onward is Sony's library.
 
 ## Status
-- **All of the game's C code on the disc is decompiled**: 425 of 425 functions EXACT.
+- **All of the game's C code on the disc is decompiled**: 472 functions, plus four small assembly routines (below). The three files build byte for byte identical.
 
   | program | folder | functions | bytes of code |
   |---|---|---|---|
-  | main program (SLUS_012.37) | src/matched/ | 355 | 456,260 |
+  | main program (SLUS_012.37) | src/matched/ | 402 | 453,764 |
   | memory card screen (MEMORY.BIN) | src/ovl_memory/ | 33 | 18,752 |
   | movie player (FMV.BIN) | src/ovl_fmv/ | 37 | 10,856 |
 
   Not included: the 3D drawing routines at 0x80010000-0x8001F94C, which the authors wrote by hand in assembly (there was never any C),
   Sony's own library code, and the data (pictures, tables, text).
-- `python3 tools/verify_all.py` re-checks all three.
+- `python3 tools/verify_all.py` re-checks the functions one by one. 55 small helpers have no entry of their own in the listings, so it counts
+  421 (four of them assembly); the helpers are covered by the build.
 - **No compiler tricks are left**: no register pins, no filler asm, no fake `volatile`. The `volatile`s that remain are the
   vsync/flip counters, which an interrupt really changes. About 20 functions have a plain unused local, which is ordinary C.
   Nothing is marked FAKE any more.
   Where the bytes cannot tell which of several wordings the original used, the file says so (e.g. func_8007F03C).
-- Four small routines (20150, 20288, 203BC, 203F0) are kept as `__asm__` blocks because the original was hand-written
-  assembly; each file says how we know. 203F0 is the RNC ProPack unpacker, with a readable C version in docs/rnc2_unpack.c.
-- Names: names.txt lists 778 names with how sure each one is (exact / clear / guess). include/names.h is generated from it, so the
+- Four small routines are kept as `__asm__` blocks (2,496 bytes, not counted above). 20150, 20288 and 203F0 were certainly written in
+  assembly: they save registers k0/k1, which the compiler never touches. 203BC almost certainly was too, but it isn't proven: C with
+  inline GTE instructions gives the same bytes. Each file says how we know. 203F0 is the RNC ProPack unpacker, with a readable C version in docs/rnc2_unpack.c.
+- Names: names.txt lists 777 names with how sure each one is (exact / clear / guess). include/names.h is generated from it, so the
   files still match by address. To change a name: edit names.txt, then run `python3 tools/names.py header`.
 - The two disc files have their own lists, names_memory.txt and names_fmv.txt: both files load at the same address (0x800E3DD8), so
   one address means different things in each. FMV.BIN's error messages gave 14 of the original function names.

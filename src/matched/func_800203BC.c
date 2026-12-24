@@ -1,7 +1,8 @@
 #include "names.h"
-/* GteDepthCueLight - hand-written GTE routine: loads RGBC from a0 and IR1-3 from a1-a3, runs DPCL
- * (depth-cue a light colour) and returns the result colour (RGB2). Kept as assembly: it is only GTE
- * coprocessor instructions and sits between the other hand-written routines. */
+/* GteDepthCueLight - GTE routine, almost certainly hand-written: loads RGBC from a0 and IR1-3 from a1-a3, runs DPCL
+ * (depth-cue a light colour) and returns the result colour (RGB2). The bytes alone don't prove it was
+ * assembly: C with inline GTE instructions compiles to the same 52 bytes. Kept as assembly because it sits between the other
+ * hand-written routines, in a block of its own before all the C code, and none of the game's C uses the GTE directly. */
 
 __asm__(
     ".set\tnoreorder\n"

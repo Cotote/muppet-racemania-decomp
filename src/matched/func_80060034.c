@@ -2,7 +2,7 @@
 /* ReadFileRetry - CD file read with retry: repeats ReadFile until it returns > 0 and no CD error flag.
  * StartXaStream - (hidden) XA stream start: CdMix full volume, Setfilter (file 1, channel), seek, ReadS.
  * SetXaMode - (hidden) XA mode setup: Setmode 0xE8, Pause, playing flag.
- * XaEndCallback - (hidden) XA end-of-track callback: on the end-marker sector of the playing channel, loops
+ * XaReadyCallback - (hidden) XA end-of-track callback: on the end-marker sector of the playing channel, loops
  *                 the track (repeat) or stops and mutes. */
 typedef struct { u8 val0, val1, val2, val3; } CdlATV;
 typedef struct { u8 minute, second, sector, track; } CdlLOC;
@@ -58,7 +58,7 @@ void SetXaMode(void) {
     gMusicFlags |= 1;
 }
 
-void XaEndCallback(int intr) {
+void XaReadyCallback(int intr) {
     CdlATV atv;
     CdlLOC loc;
     u8 filt[8];

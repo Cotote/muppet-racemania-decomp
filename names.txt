@@ -238,9 +238,8 @@ func_8005FD00 FindMusicFiles clear # code
 func_8005FDF4 LoadFile clear # code
 func_8005FF14 ReadFile clear # code
 func_80060034 ReadFileRetry clear # code
-func_80060090 StartXaStream clear # code
-func_800600EC SetXaMode clear # code
-func_80060134 XaEndCallback clear # code
+func_8006009C StartXaStream clear # code
+func_80060114 SetXaMode clear # code
 func_80060160 XaReadyCallback clear # code
 func_800602C4 PlayXaTrack clear # code
 func_80060468 PlayMusicOnce guess # code

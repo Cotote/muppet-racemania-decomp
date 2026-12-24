@@ -239,9 +239,8 @@
 #define LoadFile func_8005FDF4
 #define ReadFile func_8005FF14
 #define ReadFileRetry func_80060034
-#define StartXaStream func_80060090
-#define SetXaMode func_800600EC
-#define XaEndCallback func_80060134
+#define StartXaStream func_8006009C
+#define SetXaMode func_80060114
 #define XaReadyCallback func_80060160
 #define PlayXaTrack func_800602C4
 #define PlayMusicOnce func_80060468
